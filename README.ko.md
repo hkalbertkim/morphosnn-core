@@ -13,6 +13,15 @@
   <b>생물 영감 기반 분산형 뉴로모픽 물리 AI</b>
 </p>
 
+## 먼저 읽을 문서
+
+- [연구 개념](docs/00_CONCEPT.md)
+- [아키텍처](docs/01_ARCHITECTURE.md)
+- [벤치마크 프로토콜](docs/03_BENCHMARK_PROTOCOL.md)
+- [Toy CPG 예제](examples/toy_cpg_controller/README.md)
+
+<br />
+
 ## 개요
 
 MorphoSNN은 절지동물의 분산 신체 지능에서 출발하여, 형태 결합형 SNN 및 뉴로모픽 제어 구조를 탐색하는 공개 연구 코드베이스입니다.
