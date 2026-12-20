@@ -8,8 +8,8 @@
   <img alt="field: Physical AI" src="https://img.shields.io/badge/field-Physical%20AI-059669">
   <img alt="paradigm: Bio-inspired SNN" src="https://img.shields.io/badge/paradigm-Bio--inspired%20SNN-7c3aed">
   <img alt="focus: Distributed Control" src="https://img.shields.io/badge/focus-Distributed%20Control-f97316">
-  <a href="https://github.com/hkalbertkim/morphosnn-core/releases/tag/v0.1.0-seed">
-    <img src="https://img.shields.io/badge/release-v0.1.0--seed-23384d" alt="release">
+  <a href="https://github.com/hkalbertkim/morphosnn-core/releases/tag/v0.1.1-seed">
+    <img src="https://img.shields.io/badge/release-v0.1.1--seed-23384d" alt="Latest published release: v0.1.1-seed">
   </a>
 </p>
 
@@ -18,7 +18,14 @@
   <a href="./README.ko.md">한국어</a>
 </p>
 
-<h3 align="center">Bio-inspired Distributed Neuromorphic Physical AI</h3>
+<h1 align="center">MorphoSNN Core</h1>
+
+<p align="center"><b>Bio-inspired Distributed Neuromorphic Physical AI</b></p>
+
+- [Understand the research thesis](#overview)
+- [Explore the architecture](#architecture)
+- [Find documentation and run the toy example](#start-here)
+- [Check current status and limitations](#current-status)
 
 ## Overview
 
@@ -40,6 +47,8 @@ MorphoSNN has a full six-part visual concept set covering the problem, insect-in
 
 Read the full visual story in [`docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md`](docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md).
 
+<br />
+
 ## Where To Go Next
 
 - Documentation map: [docs/README.md](docs/README.md)
@@ -49,6 +58,8 @@ Read the full visual story in [`docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md`](docs/
 - Runnable toy CPG script: [examples/toy_cpg_controller/cpg_oscillator.py](examples/toy_cpg_controller/cpg_oscillator.py)
 
 The project uses biomimetic design principles, but does not attempt to reproduce biological nervous systems one-to-one. Instead, it abstracts distributed motor-control principles from arthropod nervous systems—segmental ganglia, central pattern generators, sensory feedback, efference copy, neuromodulation, and morphological computation—into modular SNN-based control architectures.
+
+<br />
 
 ## Why MorphoSNN
 
@@ -85,6 +96,8 @@ MorphoSNN is motivated by the view that neuromorphic AI needs concrete task-fami
 
 Read the strategy thesis: [docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md](docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md).
 
+<br />
+
 ## Architecture
 
 | Layer | Role |
@@ -101,6 +114,8 @@ Read the strategy thesis: [docs/10_NEUROMORPHIC_STRATEGIC_THESIS.md](docs/10_NEU
 MorphoSNN is informed by distributed motor-control ideas from arthropod nervous systems, central pattern generators, sensory feedback loops, efference copy, neuromodulation, and morphological computation.
 
 These ideas are used as engineering abstractions. The project does not claim biological fidelity, validated robotics performance, or guaranteed transfer across arbitrary bodies.
+
+<br />
 
 ## Start Here
 
@@ -128,6 +143,8 @@ These ideas are used as engineering abstractions. The project does not claim bio
 - [benchmarks/](benchmarks/) - KPI tables and benchmark protocol artifacts.
 - [paper/](paper/) - Technical note and publication-oriented drafts.
 
+<br />
+
 ## Current Status
 
 MorphoSNN Core is currently a seed reference repository. It contains public concept documents, a seed specification, design decision records, scientific foundation notes, a draft benchmark protocol, and a toy CPG example. It is not yet a validated robotics benchmark or deployment-ready control stack.
@@ -143,6 +160,8 @@ MorphoSNN is currently a seed reference stack. It does not claim to:
 - guarantee zero-shot or few-shot adaptation across arbitrary physical systems;
 - include partner-specific confidential data, unpublished results, or proprietary hardware designs;
 - replace high-level AI planning systems. MorphoSNN focuses on the body-near control layer between high-level planning and physical actuation.
+
+<br />
 
 ## Roadmap
 
